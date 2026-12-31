@@ -25,9 +25,11 @@
 }
 
 html {
-    font-size: clamp(var(--tw-viewport-font-size-min),
-            var(--tw-viewport-font-size),
-            var(--tw-viewport-font-size-max));
+    font-size: clamp(
+        var(--tw-viewport-font-size-min),
+        var(--tw-viewport-font-size),
+        var(--tw-viewport-font-size-max)
+    );
 }
 
 /* 宽度 */

@@ -1,0 +1,15 @@
+[fmt]
+ignorePatterns = [".github/", "*.md"]
+
+[[fmt.overrides]]
+files = ["**/*.ts", "tsconfig.json"]
+options = { useTabs = true }
+
+[[fmt.overrides]]
+files = ["**/*.css"]
+options = { tabWidth = 4 }
+
+[lint.rules]
+"@typescript-eslint/no-unused-vars" = "error"
+"@typescript-eslint/no-non-null-assertion" = "warn"
+prefer-const = "error"
